@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif">
+  <defs>
+    <style>
+      .t { font-size: 12px; fill: #475569; }
+      .tb { font-size: 12px; font-weight: 600; fill: #1E293B; }
+      .ts { font-size: 11px; fill: #64748B; }
+      .ta { font-size: 12px; font-weight: 700; fill: #1D4ED8; }
+      .tw { font-size: 11px; font-weight: 600; fill: #FFFFFF; }
+      .ld { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .bd { font-size: 11px; font-weight: 600; fill: #2563EB; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="620" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="24" y="34" class="ld">AI 助手双停靠形态</text>
+
+  <!-- 图例 -->
+  <rect x="24" y="50" width="14" height="14" rx="3" fill="#CBD5E1" stroke="#94A3B8"/>
+  <text x="44" y="61" class="ts">顶栏 / 宿主面板</text>
+  <rect x="168" y="50" width="14" height="14" rx="3" fill="#CFFAFE" stroke="#0891B2"/>
+  <text x="188" y="61" class="ts">手机画布</text>
+  <rect x="292" y="50" width="14" height="14" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="312" y="61" class="ts">AI 助手面板</text>
+  <rect x="436" y="50" width="14" height="14" rx="3" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="456" y="61" class="ts">可切换 / 展开收起</text>
+  <text x="620" y="61" class="ts">断点 1400px · 切换不卸载会话</text>
+
+  <!-- 形态 1：>=1400px 右栏 -->
+  <rect x="24" y="82" width="912" height="146" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="108" class="tb">≥1400px · 右栏（默认）</text>
+  <text x="40" y="128" class="ts">同时可见</text>
+  <text x="40" y="145" class="ts">设置栏 / 画布 / 属性</text>
+  <rect x="40" y="162" width="62" height="22" rx="11" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="52" y="177" class="bd">默认</text>
+
+  <rect x="215" y="94" width="711" height="24" rx="4" fill="#CBD5E1" stroke="#94A3B8"/>
+  <text x="228" y="110" class="t">顶栏 · AI 入口</text>
+  <rect x="215" y="126" width="120" height="90" rx="4" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="245" y="175" class="t">设置栏</text>
+  <rect x="341" y="126" width="340" height="90" rx="4" fill="#CFFAFE" stroke="#0891B2"/>
+  <rect x="477" y="136" width="68" height="72" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.5"/>
+  <rect x="483" y="143" width="56" height="10" rx="2" fill="#E0F2FE"/>
+  <rect x="483" y="158" width="56" height="38" rx="2" fill="#F0F9FF"/>
+  <text x="404" y="178" class="t">手机画布</text>
+  <rect x="687" y="126" width="110" height="90" rx="4" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="713" y="175" class="t">属性面板</text>
+  <rect x="803" y="126" width="123" height="90" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <rect x="811" y="134" width="107" height="18" rx="3" fill="#2563EB"/>
+  <text x="832" y="147" class="tw">AI 助手</text>
+  <rect x="811" y="158" width="107" height="50" rx="3" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="829" y="188" class="ts">会话 · 26%</text>
+
+  <!-- 形态 2：>=1400px 画布下方 -->
+  <rect x="24" y="240" width="912" height="146" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="266" class="tb">≥1400px · 画布下方</text>
+  <text x="40" y="286" class="ts">顶栏切换</text>
+  <text x="40" y="303" class="ts">收起 / 展开</text>
+  <rect x="40" y="320" width="76" height="22" rx="11" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="51" y="335" class="t" fill="#92400E">可切换</text>
+
+  <rect x="215" y="252" width="711" height="22" rx="4" fill="#CBD5E1" stroke="#94A3B8"/>
+  <text x="228" y="267" class="t">顶栏 · AI 入口</text>
+  <rect x="215" y="280" width="120" height="52" rx="4" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="245" y="310" class="t">设置栏</text>
+  <rect x="341" y="280" width="340" height="52" rx="4" fill="#CFFAFE" stroke="#0891B2"/>
+  <text x="477" y="310" class="t">手机画布</text>
+  <rect x="687" y="280" width="239" height="52" rx="4" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="778" y="310" class="t">属性面板</text>
+  <rect x="215" y="338" width="711" height="38" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <rect x="223" y="344" width="80" height="26" rx="3" fill="#2563EB"/>
+  <text x="239" y="361" class="tw">AI 助手</text>
+  <rect x="311" y="344" width="607" height="26" rx="3" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="592" y="361" class="ts">展开 / 收起态 · 会话连续</text>
+
+  <!-- 形态 3：<1400px 仅下方 -->
+  <rect x="24" y="398" width="912" height="146" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="424" class="tb">&lt;1400px · 仅画布下方</text>
+  <text x="40" y="444" class="ts">隐藏右栏</text>
+  <text x="40" y="461" class="ts">切换图标</text>
+  <rect x="40" y="478" width="76" height="22" rx="11" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="53" y="493" class="ts">单形态</text>
+
+  <rect x="215" y="410" width="711" height="22" rx="4" fill="#CBD5E1" stroke="#94A3B8"/>
+  <text x="228" y="425" class="t">顶栏 · AI 入口</text>
+  <rect x="215" y="438" width="466" height="52" rx="4" fill="#CFFAFE" stroke="#0891B2"/>
+  <text x="425" y="468" class="t">手机画布</text>
+  <rect x="687" y="438" width="239" height="52" rx="4" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="778" y="468" class="t">属性面板</text>
+  <rect x="215" y="496" width="711" height="38" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <rect x="223" y="502" width="80" height="26" rx="3" fill="#2563EB"/>
+  <text x="239" y="519" class="tw">AI 助手</text>
+  <rect x="311" y="502" width="607" height="26" rx="3" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="566" y="519" class="ts">展开 / 收起 · 「查看画布」一键收起</text>
+
+  <text x="24" y="578" class="ts">色块说明：蓝色为 AI 助手面板；青色为手机画布；灰色为宿主既有区域；琥珀色为可切换操作。</text>
+</svg>
